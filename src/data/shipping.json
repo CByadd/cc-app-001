@@ -1,0 +1,30 @@
+{
+  "settings": {
+    "shippingEnabled": true,
+    "defaultCharge": 0,
+    "freeShippingThreshold": 999
+  },
+  "methods": [
+    {
+      "id": 1,
+      "name": "Standard Delivery",
+      "charge": 0,
+      "deliveryTime": "5-7 Business Days",
+      "isActive": true
+    },
+    {
+      "id": 2,
+      "name": "Express Delivery",
+      "charge": 249,
+      "deliveryTime": "2-3 Business Days",
+      "isActive": true
+    },
+    {
+      "id": 3,
+      "name": "Same Day Delivery",
+      "charge": 499,
+      "deliveryTime": "Within 24 Hours",
+      "isActive": false
+    }
+  ]
+}

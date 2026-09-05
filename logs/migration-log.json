@@ -1,0 +1,29 @@
+{
+  "stats": {
+    "startedAt": "2026-07-13T17:03:44.603Z",
+    "apiProducts": 77,
+    "playwrightExtracted": 77,
+    "imagesDownloaded": 390,
+    "imagesSkipped": 0,
+    "imagesFailed": 0,
+    "imagesConvertedWebp": 390,
+    "productsFailed": [],
+    "imagesFailedList": [],
+    "duplicatesSkipped": 77,
+    "existingProducts": 77,
+    "categories": [
+      "Bracelets",
+      "Necklace",
+      "Healing products",
+      "Ring",
+      "Pyramid",
+      "Earrings",
+      "ANKLETS",
+      "Premium",
+      "Other"
+    ],
+    "totalImagesInApi": 391,
+    "completedAt": "2026-07-13T17:10:53.323Z"
+  },
+  "products": []
+}

@@ -1,0 +1,20 @@
+{
+  "brandName": "VIJOS",
+  "tagline": "Creations",
+  "footerDescription": "Exquisite handcrafted jewellery that blends timeless heritage with modern elegance. Each piece tells a unique story of craftsmanship and passion.",
+  "phone": "+91 98765 43210",
+  "email": "contact@vijoscreations.com",
+  "address": "123 Luxury Lane, Heritage District, Jaipur, India 302001",
+  "instagramUrl": "https://www.instagram.com/vijoscreations/",
+  "instagramEnabled": true,
+  "facebookUrl": "",
+  "facebookEnabled": false,
+  "twitterUrl": "",
+  "twitterEnabled": false,
+  "youtubeUrl": "",
+  "youtubeEnabled": false,
+  "whatsappNumber": "+91 98765 43210",
+  "whatsappMessage": "Hello! I am interested in your jewellery collection.",
+  "whatsappButtonText": "Chat with us",
+  "whatsappEnabled": true
+}
